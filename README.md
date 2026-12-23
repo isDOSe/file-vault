@@ -13,6 +13,8 @@
 
 Supported Laravel versions: **12 · 13** &nbsp;·&nbsp; PHP **8.2+**
 
+<img src=".github/assets/file-vault.webp" alt="File Vault — streaming AES-256-CBC file encryption for Laravel" width="680">
+
 </div>
 
 ---
